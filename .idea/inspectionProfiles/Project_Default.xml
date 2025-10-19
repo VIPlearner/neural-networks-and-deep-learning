@@ -1,0 +1,13 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="AutoCloseableResource" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="METHOD_MATCHER_CONFIG" value="java.util.Formatter,format,java.io.Writer,append,com.google.common.base.Preconditions,checkNotNull,org.hibernate.Session,close,java.io.PrintWriter,printf,java.io.PrintStream,printf,java.lang.foreign.Arena,ofAuto,java.lang.foreign.Arena,global,org.mockito.MockitoAnnotations,openMocks,com.nomba.merchant_acquiring.tms.api.TmsResource,filterBillPaymentMenu|bulkUpdateBillPaymentMenuItem|updateBillPaymentMenuItem,com.nomba.merchant_acquiring.tms.usecase.TmsTransactionService,filterTnxsSummary,com.nomba.merchant_acquiring.tms.api.TILLResource,confirmOracleMicrosTransaction,com.nomba.merchant_acquiring.mcore.apiclient.ApiClient,exchange,javax.ws.rs.client.SyncInvoker,post|delete,com.nomba.merchant_acquiring.tms.services.till.TILLTransactionService,confirmTillTransaction|confirmTillTransactionV2,com.nomba.merchant_acquiring.tms.usecase.ITmsNotificationService,pushNotificationToTerminal,com.nomba.merchant_acquiring.tms.services.till.VendorApiTillService,handleTILLAccountRegistration|handleTILLTerminalSubscription" />
+    </inspection_tool>
+    <inspection_tool class="EqualsWithItself" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoreNonFinalClassesInTest" value="true" />
+    </inspection_tool>
+    <inspection_tool class="LombokGetterMayBeUsed" enabled="false" level="WARNING" enabled_by_default="false" />
+    <inspection_tool class="LombokSetterMayBeUsed" enabled="false" level="WARNING" enabled_by_default="false" />
+  </profile>
+</component>
